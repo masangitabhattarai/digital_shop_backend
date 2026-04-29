@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Flutter / Android
+.gradle/
+build/
+android/.gradle/
+android/app/build/
+
+# VS Code
+.vscode/
